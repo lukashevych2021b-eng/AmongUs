@@ -1,0 +1,31 @@
+body{
+  font-family: sans-serif;
+  margin: 0;
+  background: #583ffb;
+background: radial-gradient(circle, rgba(88, 63, 251, 1) 2%, rgba(71, 80, 161, 1) 13%, rgba(63, 129, 251, 1) 26%, rgba(46, 66, 219, 1) 37%, rgba(131, 106, 199, 1) 45%, rgba(113, 12, 156, 1) 54%, rgba(189, 87, 154, 1) 62%, rgba(225, 77, 127, 1) 72%, rgba(252, 70, 107, 1) 82%, rgba(222, 13, 65, 1) 86%, rgba(233, 72, 121, 1) 90%, rgba(248, 70, 110, 1) 95%, rgba(252, 70, 107, 1) 99%);
+}
+
+.magic-button {
+
+  padding: 25px;
+
+  border-radius: 10px;
+
+  text-decoration: none;
+
+  color: white;
+
+  font-size: 24px;
+
+  font-weight: bold;
+
+  background: linear-gradient(to right, purple, pink);
+  margin:70px ;
+}
+
+.magic-button:hover {
+  background: linear-gradient(to left, purple, pink);
+}
+.images{
+    margin-bottom: 40px;
+}
